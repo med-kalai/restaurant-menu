@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="shortcut icon" href="Images/LOGO1.jpg" type="image/x-icon" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Delicious Bites Menu</title>
+  </head>
+  <body>
+    <!-- CREATION NAV BARE-->
+    <nav
+      style="
+        background-color: black;
+        height: 40px;
+        border-radius: 5px;
+        box-shadow: 5px 5px #888888;
+      "
+    >
+      <ul
+        style="
+          list-style-type: none;
+          padding: 1%;
+          margin: 0%;
+          display: flex;
+          justify-content: flex-end;
+          gap: 20px;
+          color: aliceblue;
+          font-size: medium;
+          font-weight: bold;
+        "
+      >
+        <style>
+          li:hover {
+            font-size: 20px;
+          }
+        </style>
+        <li>Home</li>
+        <li>Appetizers</li>
+        <li>Main Courses</li>
+        <li>Desserts</li>
+        <li>Contact</li>
+      </ul>
+    </nav>
+    <h1 style="text-align: center">Bienvenue au Restaurant</h1>
+
+    <!-- Appetizers -->
+    <style>
+      .container {
+        display: flex;
+        align-items: center; /* centre verticalement */
+        justify-content: space-between; /* espace entre les deux */
+        gap: 20px;
+        margin: 40px auto;
+        padding: 20px;
+        border-radius: 12px;
+      }
+      .text {
+        flex: 1;
+        font-size: 18px;
+        line-height: 1.6;
+      }
+      .image {
+        flex: 1;
+      }
+      .image img {
+        width: 600px;
+        height: 500px;
+        border-radius: 12px;
+        display: block;
+        padding: 2px;
+      }
+      p {
+        font-family: "Times New Roman", Times, serif;
+      }
+      table {
+        background-color: #832912;
+        font-weight: bold;
+        color: #ffffff;
+        font-family: "Courier New", Courier, monospace;
+        font-size: medium;
+      }
+    </style>
+
+    <div class="container">
+      <div class="text">
+        <h2>Appetizers</h2>
+        <p>
+          Découvrez nos entrées légères et savoureuses, idéales pour éveiller
+          vos papilles. Préparées avec des ingrédients frais, elles combinent
+          simplicité et raffinement pour commencer votre repas en douceur.
+        </p>
+        <table>
+          <tr>
+            <td>Bruschetta Tomate & Basilic ..................</td>
+            <td>50DT</td>
+          </tr>
+          <tr>
+            <td>Salade Méditerranéenne .......................</td>
+            <td>70DT</td>
+          </tr>
+          <tr>
+            <td>Soupe du Jour ................................</td>
+            <td>25.5DT</td>
+          </tr>
+          <tr>
+            <td>Mini Samoussas aux Légumes ....................</td>
+            <td>99DT</td>
+          </tr>
+          <tr>
+            <td>Crevettes Marinées à l'Ail ....................</td>
+            <td>120.9DT</td>
+          </tr>
+        </table>
+      </div>
+      <div class="image">
+        <img src="Images/Appetizers.jpg" alt="Appetizers" />
+      </div>
+    </div>
+    <!-- Main Courses -->
+
+    <div class="container">
+      <div class="image">
+        <img src="Images/Main_Courses.jpg" alt="Main Courses" />
+      </div>
+      <div class="text">
+        <h2>Main Courses</h2>
+        <p>
+          Nos plats principaux sont préparés avec soin à partir de produits
+          locaux et de saison. Chaque assiette allie tradition et créativité
+          pour offrir une expérience culinaire unique.
+        </p>
+        <table>
+          <tr>
+            <td>Pâtes fraîches aux champignons et crème légère</td>
+            <td>150DT</td>
+          </tr>
+          <tr>
+            <td>Filet de saumon rôti aux herbes et légumes de saison</td>
+            <td>170DT</td>
+          </tr>
+          <tr>
+            <td>Burger maison avec bœuf maturé et cheddar</td>
+            <td>125.5DT</td>
+          </tr>
+          <tr>
+            <td>Poulet rôti au citron et aux épices méditerranéennes</td>
+            <td>199DT</td>
+          </tr>
+          <tr>
+            <td>Couscous aux légumes et pois chiches</td>
+            <td>220.9DT</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+    <!-- Desserts -->
+
+    <div class="container">
+      <div class="text">
+        <h2>Desserts</h2>
+        <p>
+          Terminez votre repas en douceur avec nos desserts faits maison. Des
+          classiques incontournables aux créations originales, chaque bouchée
+          est une tentation.
+        </p>
+        <table>
+          <tr>
+            <td>Tarte au citron meringuée ..................</td>
+            <td>20DT</td>
+          </tr>
+          <tr>
+            <td>Moelleux au chocolat avec cœur fondant .....</td>
+            <td>35DT</td>
+          </tr>
+          <tr>
+            <td>Panna cotta aux fruits rouges ..............</td>
+            <td>45.5DT</td>
+          </tr>
+          <tr>
+            <td>Tiramisu traditionnel ....................</td>
+            <td>11.5DT</td>
+          </tr>
+          <tr>
+            <td>Glaces artisanales .......................</td>
+            <td>9.9DT</td>
+          </tr>
+        </table>
+      </div>
+      <div class="image">
+        <img src="Images/Dessert.jpg" alt="Desserts" />
+      </div>
+    </div>
+    <!-- Contact-->
+    <style>
+      .contact {
+        height: 100px;
+        background-color: #832912;
+        justify-content: center;
+      }
+      .contact h1 {
+        text-align: center;
+      }
+      .contact a {
+        color: blanchedalmond;
+        text-align: center;
+      }
+      .contact h1 :hover {
+        color: black;
+        font-size: larger;
+      }
+    </style>
+    <div class="contact">
+      <h1>
+        <a href="Contact.html"> Contact us for reservations </a>
+      </h1>
+    </div>
+  </body>
+</html>

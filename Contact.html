@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+  </head>
+  <body>
+    <div
+      style="
+        background-color: black;
+        height: 40px;
+        border-radius: 5px;
+        box-shadow: 5px 5px #888888;
+        height: 50px;
+      "
+    >
+      <h1 style="text-align: center; color: #ffffff">Contact</h1>
+    </div>
+
+    <section style="margin: 20px; padding: 20px">
+      <style>
+        input,
+        select,
+        textarea {
+          width: 100%;
+          padding: 12px 20px;
+          margin: 8px 0;
+          display: block;
+          border: 1px solid #ccc;
+          border-radius: 4px;
+          box-sizing: border-box;
+        }
+        form {
+          width: 100%;
+        }
+        input[type="button"] {
+          background-color: #832912;
+          color: #ffffff;
+          font-size: 30px;
+          font-weight: bolder;
+          border-radius: 12px;
+        }
+        input[type="button"]:hover {
+          background-color: #0c0c0c;
+          color: #832912;
+          font-size: 35px;
+        }
+      </style>
+      <div>
+        <div
+          style="
+            border-radius: 5px;
+            background-color: #f2f2f2;
+            padding: 20px;
+            width: 100%;
+          "
+        >
+          <form action="">
+            <label>First Name</label>
+            <input
+              type="text"
+              id="F_NAME"
+              name="firstname"
+              placeholder="Your name"
+              required
+            />
+            <label>Last Name</label>
+            <input
+              type="text"
+              id="L_NAME"
+              name="lastname"
+              placeholder="Your last name"
+              required
+            />
+            <label> Phone </label>
+            <input
+              type="tel"
+              id="tel"
+              name="tel"
+              placeholder="Your phone"
+              required
+            />
+            <label>Menu</label>
+            <select required>
+              <option value="-1">--Please choose your menu --</option>
+              <option value="1">Appetizers</option>
+              <option value="2">Main Courses</option>
+              <option value="3">Desserts</option>
+            </select>
+            <label> Description</label>
+
+            <textarea
+              id="Description"
+              name="Description"
+              rows="6"
+              cols="50"
+            ></textarea>
+            <input type="button" value="Reserve Now" onclick="msg()" />
+          </form>
+          <script>
+            function msg() {
+              alert(
+                "✅ Your reservation has been successfully made. Thank you!"
+              );
+              window.location.href = "Index.html";
+            }
+          </script>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
